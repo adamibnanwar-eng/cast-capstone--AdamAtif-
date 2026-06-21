@@ -1,0 +1,35 @@
+
+==================================================
+             SPOT PATROL MISSION REPORT           
+==================================================
+
+--- MISSION SUMMARY ---
+Unique Laps      : 3
+Unique Waypoints : 11
+Sensor Types     : 8
+
+--- DETECTED FAULTS ---
+Total Faults Found: 13
+Lap 1, Waypoint hallway_A, Sensor proximity_cm: FAULT_LOW (8.27 cm)
+Lap 2, Waypoint hallway_C, Sensor proximity_cm: FAULT_LOW (8.04 cm)
+Lap 2, Waypoint server_room, Sensor temp_motor_FL: FAULT_HIGH (69.62 C)
+Lap 2, Waypoint server_room, Sensor temp_motor_RR: FAULT_HIGH (69.66 C)
+Lap 2, Waypoint server_room, Sensor temp_motor_RL: FAULT_HIGH (67.36 C)
+Lap 2, Waypoint server_room, Sensor temp_motor_RR: FAULT_HIGH (66.51 C)
+Lap 2, Waypoint server_room, Sensor temp_motor_FL: FAULT_HIGH (67.98 C)
+Lap 2, Waypoint server_room, Sensor temp_motor_RL: FAULT_HIGH (68.55 C)
+Lap 2, Waypoint server_room, Sensor temp_motor_RR: FAULT_HIGH (69.72 C)
+Lap 3, Waypoint hallway_A, Sensor proximity_cm: FAULT_LOW (8.76 cm)
+Lap 3, Waypoint hallway_B, Sensor proximity_cm: FAULT_LOW (8.43 cm)
+Lap 3, Waypoint hallway_C, Sensor proximity_cm: FAULT_LOW (8.95 cm)
+Lap 3, Waypoint hallway_D, Sensor proximity_cm: FAULT_LOW (9.41 cm)
+
+--- SENSOR AVERAGES (HIGHEST TO LOWEST) ---
+Sensor proximity_cm: 120.49
+Sensor battery_pct: 69.7
+Sensor temp_motor_RR: 43.9
+Sensor temp_motor_FR: 43.76
+Sensor temp_motor_FL: 43.27
+Sensor temp_motor_RL: 42.39
+Sensor temp_body: 33.29
+Sensor velocity_ms: 1.1
